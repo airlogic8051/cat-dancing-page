@@ -1,0 +1,84 @@
+.cat-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.cat-wrapper {
+  will-change: transform;
+  cursor: pointer;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.4));
+  transition: filter 0.3s ease;
+}
+
+.cat-wrapper:hover {
+  filter: drop-shadow(0 10px 30px rgba(245, 166, 35, 0.5));
+}
+
+.cat-image {
+  width: 200px;
+  height: 220px;
+  display: block;
+  user-select: none;
+}
+
+.cat-shadow {
+  width: 120px;
+  height: 20px;
+  background: radial-gradient(ellipse, rgba(0, 0, 0, 0.5) 0%, transparent 70%);
+  border-radius: 50%;
+  margin-top: 8px;
+  transition: all 0.3s ease;
+}
+
+.shadow-dancing {
+  animation: float-shadow 0.8s ease-in-out infinite;
+}
+
+.notes-container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 60px;
+  pointer-events: none;
+}
+
+.music-note {
+  position: absolute;
+  font-size: 1.6rem;
+  color: #64c8ff;
+  font-weight: bold;
+  animation: note-float 1.2s ease-out infinite;
+}
+
+.note-1 { left: 10%;  animation-delay: 0s;    color: #ff6b9d; }
+.note-2 { left: 35%;  animation-delay: 0.3s;  color: #64c8ff; }
+.note-3 { left: 60%;  animation-delay: 0.6s;  color: #ffd700; }
+.note-4 { left: 80%;  animation-delay: 0.9s;  color: #90ee90; }
+
+@media (max-width: 480px) {
+  .cat-image {
+    width: 150px;
+    height: 165px;
+  }
+  .cat-shadow {
+    width: 90px;
+  }
+  .music-note {
+    font-size: 1.2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cat-image {
+    width: 260px;
+    height: 286px;
+  }
+  .cat-shadow {
+    width: 156px;
+  }
+}

@@ -1,0 +1,79 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.control-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 36px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.3s ease;
+  outline: none;
+  letter-spacing: 0.05em;
+}
+
+.control-btn:focus-visible {
+  outline: 3px solid #64c8ff;
+  outline-offset: 3px;
+}
+
+.control-btn:active {
+  transform: scale(0.96);
+}
+
+.control-btn.playing {
+  background: linear-gradient(135deg, #ff6b9d, #c44dff);
+  color: white;
+  box-shadow: 0 6px 24px rgba(196, 77, 255, 0.45);
+}
+
+.control-btn.playing:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(196, 77, 255, 0.6);
+}
+
+.control-btn.paused {
+  background: linear-gradient(135deg, #64c8ff, #0099cc);
+  color: white;
+  box-shadow: 0 6px 24px rgba(100, 200, 255, 0.45);
+}
+
+.control-btn.paused:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(100, 200, 255, 0.6);
+}
+
+.btn-icon {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.btn-label {
+  font-size: 1rem;
+}
+
+.status-text {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  min-height: 1.4em;
+}
+
+@media (max-width: 480px) {
+  .control-btn {
+    padding: 12px 28px;
+    font-size: 1rem;
+  }
+  .status-text {
+    font-size: 0.85rem;
+  }
+}
